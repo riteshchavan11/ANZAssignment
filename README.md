@@ -5,9 +5,13 @@ This is an Android application developed as part of the ANZ assignment. It demon
 ## 📱 Screenshots
 
 <p align="center">
-  <img src="screenshots/home.png" width="250"/>
-  <img src="screenshots/details.png" width="250"/>
+  <img src="screenshots/user_list.png" width="250"/>
+  <img src="screenshots/user_details.png" width="250"/>
 </p>
+
+
+https://github.com/user-attachments/assets/eebc8c81-2a69-4596-8865-673f068fb0e5
+
 
 ## Technologies Used
 
