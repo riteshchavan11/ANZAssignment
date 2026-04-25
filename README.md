@@ -2,6 +2,13 @@
 
 This is an Android application developed as part of the ANZ assignment. It demonstrates fetching a list of users from a remote API and showing their details using modern Android development practices.
 
+## 📱 Screenshots
+
+<p align="center">
+  <img src="screenshots/home.png" width="250"/>
+  <img src="screenshots/details.png" width="250"/>
+</p>
+
 ## Technologies Used
 
 - **Kotlin**: The primary programming language used for development.
